@@ -1,28 +1,23 @@
+# Tata InnoVent - Week 1
+# Student Name: YUKESH B
 
-# TATA INNOVENT – WEEK 1
+print("TATA INNOVENT - WEEK 1")
 
-## Student Details
-- Name: YUKESH B
-- Register Number: 7376251EC351
-- Department: ECE
-- Week Number: 1
-- Week Starting Date: 21.12.2026
-- Week Ending Date: 26.12.2026
+name = input("Enter Student Name: ")
+reg_no = input("Enter Register Number: ")
 
-## Week 1 Activities
-- Explored the Tata InnoVent initiative.
-- Understood the importance of innovation.
-- Identified real-world problems.
-- Learned about project development.
-- Recorded initial project ideas.
+print("\nStudent Details")
+print("Name:", name)
+print("Register Number:", reg_no)
 
-## Objective
-To understand innovation and develop ideas
-that can solve real-world problems.
+idea = input("\nEnter your project idea: ")
+problem = input("Enter the problem it solves: ")
 
-## Tools Used
-- GitHub
-- Web Research
+print("\nPROJECT DETAILS")
+print("Project Idea:", idea)
+print("Problem:", problem)
 
-## Status
-Week 1 Activities Completed.
+status = "Initial Planning"
+print("Project Status:", status)
+print("Week 1 Activity Completed")
+
